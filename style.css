@@ -15,28 +15,29 @@ body {
 header, main, footer, nav, section, article { display: block; }
 /* Keep the navigation and contact links centered on contrasting bands. */
 nav, footer {
-  /* Keep each bar full width without causing horizontal overflow. */
-  width: calc(100% + 64px);
-  margin-left: -32px;
+  background: #505050;
+  text-align: center;
+  padding: 10px 14px;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
 }
-nav {
-  /* Center links and let them wrap onto multiple rows. */
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 0.15em 0.4em;
-  margin-bottom: 1.5rem;
-}
+nav { margin-bottom: 1.5rem; }
+nav a, footer a { white-space: nowrap; }
+a, a:visited { color: #ffad4d; }
+a:hover, a:focus { color: #ffd08a; }
+.separator { padding: 0 0.35em; }
+footer { margin-top: 2rem; }
+hr { border: 0; border-top: 1px solid #b8b8b8; }
+img, object { max-width: 100%; }
+pre { max-width: 100%; overflow-x: auto; }
+#readme { overflow-wrap: anywhere; }
 @media (max-width: 600px) {
-  body {
-    padding: 0 16px;
-    font-size: 1.0625rem;
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.15em 0.4em;
+    line-height: 1.5;
   }
-  nav, footer {
-    width: calc(100% + 32px);
-    margin-left: -16px;
-    padding: 10px 12px;
-  }
-  nav { line-height: 1.5; }
 }
