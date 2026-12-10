@@ -1,6 +1,15 @@
 /* One small stylesheet is shared by every page. */
-html { box-sizing: border-box; }
-*, *::before, *::after { box-sizing: inherit; }
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
 body {
   width: 100%;
   max-width: 1280px;
@@ -12,37 +21,94 @@ body {
   font-size: 1.25rem;
   line-height: 1.5;
 }
-header, main, footer, nav, section, article { display: block; }
+
+header,
+main,
+footer,
+nav,
+section,
+article {
+  display: block;
+}
+
 /* Keep the navigation and contact links centered on contrasting bands. */
-nav, footer {
+nav,
+footer {
   background: #505050;
   text-align: center;
   padding: 10px 14px;
   width: 100vw;
   margin-left: calc(50% - 50vw);
 }
-nav { margin-bottom: 1.5rem; }
-nav a, footer a { white-space: nowrap; }
+
+nav {
+  margin-bottom: 1.5rem;
+}
+
+nav a,
+footer a {
+  white-space: nowrap;
+}
+
 nav a + a,
 footer a + a {
   margin-left: 0.7em;
 }
-a, a:visited { color: #ffad4d; }
-a:hover, a:focus { color: #ffd08a; }
-footer { margin-top: 2rem; }
-hr { border: 0; border-top: 1px solid #b8b8b8; }
-img, object { max-width: 100%; }
-pre { max-width: 100%; overflow-x: auto; }
-#readme { overflow-wrap: anywhere; }
 
-@media (max-width: 600px) {
-  body { padding: 0 16px; font-size: 1.0625rem; }
-  nav { line-height: 2; }
-  nav a, footer a { display: inline-block; }
-  object { height: 70vh; }
+a,
+a:visited {
+  color: #ffad4d;
 }
 
-/* Profile Photo config(s) */
+a:hover,
+a:focus {
+  color: #ffd08a;
+}
+
+footer {
+  margin-top: 2rem;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #b8b8b8;
+}
+
+img,
+object {
+  max-width: 100%;
+}
+
+pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#readme {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 16px;
+    font-size: 1.0625rem;
+  }
+
+  nav {
+    line-height: 2;
+  }
+
+  nav a,
+  footer a {
+    display: inline-block;
+  }
+
+  object {
+    height: 70vh;
+  }
+}
+
+/* Profile photo configuration. */
 .profile-photo {
   float: right;
   width: min(32%, 260px);
