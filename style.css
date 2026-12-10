@@ -31,8 +31,10 @@ hr { border: 0; border-top: 1px solid #b8b8b8; }
 img, object { max-width: 100%; }
 pre { max-width: 100%; overflow-x: auto; }
 #readme { overflow-wrap: anywhere; }
+
 @media (max-width: 600px) {
   body { padding: 0 16px; font-size: 1.0625rem; }
   nav { line-height: 2; }
+  nav a, footer a { display: inline-block; }
   object { height: 70vh; }
 }
