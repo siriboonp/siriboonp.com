@@ -38,3 +38,23 @@ pre { max-width: 100%; overflow-x: auto; }
   nav a, footer a { display: inline-block; }
   object { height: 70vh; }
 }
+
+/* Profile Photo config(s) */
+.profile-photo {
+  float: right;
+  width: min(32%, 260px);
+  margin: 0 0 1rem 1.5rem;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .profile-photo {
+    float: none;
+    width: min(70%, 220px);
+    margin: 0 auto 1rem;
+  }
+}
