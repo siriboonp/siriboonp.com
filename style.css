@@ -23,9 +23,12 @@ nav, footer {
 }
 nav { margin-bottom: 1.5rem; }
 nav a, footer a { white-space: nowrap; }
+nav a + a,
+footer a + a {
+  margin-left: 0.7em;
+}
 a, a:visited { color: #ffad4d; }
 a:hover, a:focus { color: #ffd08a; }
-.separator { padding: 0 0.35em; }
 footer { margin-top: 2rem; }
 hr { border: 0; border-top: 1px solid #b8b8b8; }
 img, object { max-width: 100%; }
